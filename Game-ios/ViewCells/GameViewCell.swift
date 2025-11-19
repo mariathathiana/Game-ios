@@ -18,6 +18,7 @@ class GameViewCell: UITableViewCell {
     @IBOutlet weak var genreLabel: UILabel!
     
     @IBOutlet weak var platformLabel: UILabel!
+    @IBOutlet weak var descriptionLabel: UILabel!
     
     
     override func awakeFromNib() {

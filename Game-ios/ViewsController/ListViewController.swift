@@ -45,6 +45,14 @@ class ListViewController: UIViewController,UITableViewDataSource {
         }
         
     }
+    
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        let detailVC = segue.destination as! DetailViewController
+        let indexPath = tableView.indexPathForSelectedRow!
+        let game = gameList[indexPath.row]
+        detailVC.game = game
+        tableView.deselectRow(at: indexPath, animated: true)
+    }
 
 
 }
